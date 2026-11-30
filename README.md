@@ -36,27 +36,32 @@ I'm Alpha Coder 99, a 17-year-old self-taught Python developer from Pakistan. I'
 
 ✅Chap#18(4_pillors_of_OOPs -> Inheritance , -> Poly)
 
- ✅Chap#19(Decorators)
-✅Chap#20(Further_Concepts_of_OOPs)
-✅Chap#21(Generators)
-✅Chap#22(Code Organization)
-iterators(map,filter,reduce)
-Project#17()
 
+✅Chap#18(Decorators)
+✅Chap#19(Further_Concepts_of_OOPs)
+✅Chap#20(Generators)
+✅Chap#21(Code Organization)
+✅chap#22iterators(map,filter,reduce)
 
-
+✅Chap#23(Tkinter_LIbaray) 
+✅Project#17(Quiz_Game) ✅Project#18(Number_Guessing_Game)
+✅Project#19(Tic_Tac_Toe_game🤗🎮) ✅Project#20(Digital_Clock⏰)
+✅Project#21(Bike_Rental_system🚲) ✅Project#22(ATM_Machine🏧) ✅Project#23(CoffeeApp☕🍵)
+✅Project#24(House_Services_App🏡🚛) ✅project#25(REstuarant_App🍔🍕🍚🍜🍝🍗😋)
+✅Project#26(Choose_Your_Own_Advabture_Game🎮)
+✅Project#27(ExpenseSplitter) ✅Project#28(ExpenseSplitterPRO)
+✅Project#29(Habit_Trackerwithstreaks.py) 
+✅Chap#24(psutil_module)✅Project#30(System Health Moniter💻)
 ✅Chap#23(Json_File_Handling) ✅Chap#24(CSV_File_Handling)
- 
-✅Chap#25(Tkinter_LIbaray) ✅Chap#26(psutil_module)
-✅Project#12(Quiz_Game) ✅Project#13(Number_Guessing_Game)
-✅Project#14(Tic_Tac_Toe_game🤗🎮) ✅Project#15(Digital_Clock⏰)
-✅Project#16(Bike_Rental_system🚲) ✅Project#17(ATM_Machine🏧) ✅Project#18(CoffeeApp☕🍵)
-✅Project#19(House_Services_App🏡🚛) ✅project#20(REstuarant_App🍔🍕🍚🍜🍝🍗😋)
-✅Project#21(Choose_Your_Own_Advabture_Game🎮)✅Project#22(System Health Moniter💻)
-✅Project#23(ExpenseSplitter) ✅Project#24(ExpenseSplitterPRO)
-✅Project#25(Habit_Trackerwithstreaks.py) 
-
-✅Chap#27(Os_module)✅Project#26(File_Organizer)✅Chap#33requet module
+✅Project#31(student_mangement_advancedwith oops)
+✅Chap#25(Lxml_module)
+✅ Chap#26(Threading)
+✅Chap#27(Inpect module)
+✅Chap#28(intal ecxtrenal module qlite)
+✅Chap#29(tevting devuging c profiling)
+✅Chap#30(config paor module)
+✅Chap#31(Os_module)
+✅Project#32(File_Organizer)✅Chap#32requet module
 ✅Chap#33(API_Handling) , To-Do app
 ✅Chap#32(stramlitGUI)✅Project#33(TO_DO_App(Advabced))
 
@@ -74,3 +79,4 @@ Project#17()
 
 ✅Chap#34(DataBase)
 Expene tracker Pro ,Resturant Mangemnt app pro
+
