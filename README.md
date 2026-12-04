@@ -48,10 +48,12 @@ I'm Alpha Coder 99, a 17-year-old self-taught Python developer from Pakistan. I'
 ✅Project#19(Tic_Tac_Toe_game🤗🎮) ✅Project#20(Digital_Clock⏰)
 ✅Project#21(Bike_Rental_system🚲) ✅Project#22(ATM_Machine🏧) ✅Project#23(CoffeeApp☕🍵)
 ✅Project#24(House_Services_App🏡🚛) ✅project#25(REstuarant_App🍔🍕🍚🍜🍝🍗😋)
-✅Project#26(Choose_Your_Own_Advabture_Game🎮)
-✅Project#27(ExpenseSplitter) ✅Project#28(ExpenseSplitterPRO)
-✅Project#29(Habit_Trackerwithstreaks.py) 
-✅Chap#24(psutil_module)✅Project#30(System Health Moniter💻)
+✅Project#25(Choose_Your_Own_Advabture_Game🎮)
+✅Project#26(ExpenseSplitter) 
+✅Project#27(Habit_Trackerwithstreaks.py) 
+✅Chap#28(psutil_module)✅Project#30(System Health Moniter💻)
+
+
 ✅Chap#23(Json_File_Handling) ✅Chap#24(CSV_File_Handling)
 ✅Project#31(student_mangement_advancedwith oops)
 ✅Chap#25(Lxml_module)
