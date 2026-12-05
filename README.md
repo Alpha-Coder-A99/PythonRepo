@@ -33,26 +33,23 @@ I'm Alpha Coder 99, a 17-year-old self-taught Python developer from Pakistan. I'
 ✅Project#16(CRUD_operation)
 ✅Chap#16(OOPs)
 ✅Chap#17(Types_of_Attributes&methods)
-
-✅Chap#18(4_pillors_of_OOPs -> Inheritance , -> Poly)
-
-
+------>
+✅Chap#18(4_pillors_of_OOPs -> Inheritance , -> Polymorphism)
 ✅Chap#18(Decorators)
 ✅Chap#19(Further_Concepts_of_OOPs)
 ✅Chap#20(Generators)
 ✅Chap#21(Code Organization)
 ✅chap#22iterators(map,filter,reduce)
-
-✅Chap#23(Tkinter_LIbaray) 
 ✅Project#17(Quiz_Game) ✅Project#18(Number_Guessing_Game)
 ✅Project#19(Tic_Tac_Toe_game🤗🎮) ✅Project#20(Digital_Clock⏰)
 ✅Project#21(Bike_Rental_system🚲) ✅Project#22(ATM_Machine🏧) ✅Project#23(CoffeeApp☕🍵)
 ✅Project#24(House_Services_App🏡🚛) ✅project#25(REstuarant_App🍔🍕🍚🍜🍝🍗😋)
 ✅Project#25(Choose_Your_Own_Advabture_Game🎮)
-✅Project#26(ExpenseSplitter) 
+✅Project#26(ExpenseSplitter)  
 ✅Project#27(Habit_Trackerwithstreaks.py) 
+✅Chap#23(Tkinter_LIbaray) 
 ✅Chap#28(psutil_module)✅Project#30(System Health Moniter💻)
-
+<-------
 
 ✅Chap#23(Json_File_Handling) ✅Chap#24(CSV_File_Handling)
 ✅Project#31(student_mangement_advancedwith oops)
@@ -60,11 +57,14 @@ I'm Alpha Coder 99, a 17-year-old self-taught Python developer from Pakistan. I'
 ✅ Chap#26(Threading)
 ✅Chap#27(Inpect module)
 ✅Chap#28(intal ecxtrenal module qlite)
-✅Chap#29(tevting devuging c profiling)
+✅Chap#29(testing debuging c profiling)
 ✅Chap#30(config paor module)
+----->
 ✅Chap#31(Os_module)
 ✅Project#32(File_Organizer)✅Chap#32requet module
-✅Chap#33(API_Handling) , To-Do app
+✅Chap#33(API_Handling)
+-----> 
+, To-Do app
 ✅Chap#32(stramlitGUI)✅Project#33(TO_DO_App(Advabced))
 
 
