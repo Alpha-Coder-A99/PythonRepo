@@ -40,6 +40,8 @@ obj1.metrial()
 
 
 
-"""(Note: Built-in functions like len() are also considered Function Polymorphism 
+"""
+(Note: Built-in functions like len() are also considered Function Polymorphism 
 because a single function can accept strings, lists, dictionaries, and custom objects 
-that implement __len__"""
+that implement __len__
+"""
