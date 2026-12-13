@@ -33,8 +33,10 @@ I'm Alpha Coder 99, a 17-year-old self-taught Python developer from Pakistan. I'
 ✅Project#16(CRUD_operation)
 ✅Chap#16(OOPs)
 ✅Chap#17(Types_of_Attributes&methods)
---> 
-✅Chap#18(4_pillors_of_OOPs -> Inheritance , -> Polymorphism)
+------ 
+✅Chap#18(4_pillors_of_OOPs -> Inheritance(single_inheitance,Multipleinheritance,
+Multi_Level_Inheritance,Hierarchial_Inheritance,Hybrid_Inheritance) 
+-> Poly )
 ✅Chap#18(Decorators)
 ✅Chap#19(Further_Concepts_of_OOPs)
 ✅Chap#20(Generators)
@@ -49,7 +51,7 @@ I'm Alpha Coder 99, a 17-year-old self-taught Python developer from Pakistan. I'
 ✅Project#27(Habit_Trackerwithstreaks.py) 
 ✅Chap#23(Tkinter_LIbaray) 
 ✅Chap#28(psutil_module)✅Project#30(System Health Moniter💻)
-<-------
+-------
 
 ✅Chap#23(Json_File_Handling) ✅Chap#24(CSV_File_Handling)
 ✅Project#31(student_mangement_advancedwith oops)
